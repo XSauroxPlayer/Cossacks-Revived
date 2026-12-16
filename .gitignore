@@ -1,0 +1,15 @@
+# The game and everything made from it stays out of git
+/Cossacks/
+/game/
+/decomp/
+/ghidra_project/
+/dist/
+/scratch/
+/wrapper/build/
+*.iso
+*.bin
+*.cue
+/langpacks/
+/*.rar
+__pycache__/
+/.claude/

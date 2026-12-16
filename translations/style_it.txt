@@ -1,0 +1,38 @@
+# Examples from the Italian European Wars (FX Interactive): match this style.
+
+< Wrong Internet settings have been discovered on your computer. It seems that you do not have your own IP address visible beyond your LAN. Please, consult your Network Administrator. If you press ‘OK’ you will be able to chat, but not create or join rooms.  In case ‘Ignore’ is pressed, you will be able to create a room, but it will hardly be seen to other players. Besides, you are likely to face problems when connecting to another room.
+> Sono state rilevate impostazioni errate di Internet sul tuo computer. Sembra che tu non abbia un indirizzo IP visibile oltre il tuo LAN. Ti preghiamo di contattare il tuo Amministratore di Rete. Se premi ‘OK’ potrai chattare, ma non creare o entrare nelle stanze. Se premi ‘Ignora’, potrai creare una stanza, ma sarà poco visibile agli altri giocatori. Inoltre, è probabile che avrai problemi ad entrare nelle stanze.
+
+< Best defensive structure. Can only be destroyed by artillery, grenadiers or archers. Conducting upgrades to increase the number of cannon in a tower will improve its rate of fire. The upgrades should be made separately for each tower. Towers require much iron and coal for shooting.
+> La miglior struttura di difesa. Può essere distrutta solo dall'artiglieria, dai granatieri o dagli arcieri. Potenziala aumentando il numero di cannoni di una torre per migliorare la sua cadenza di fuoco. I potenziamenti devono essere realizzati indipendentemente per ogni torre. Le torri consumano molto ferro e carbone per sparare.
+
+< Provides you with additional peasants. Peasants can bring their procured stone, wood and food here. Provides lodgings for 100 people. Can be captured by the enemy. Once all other buildings have been completed, return here to progress to the next technological epoch.
+> Ti fornisce contadini in più, che potranno portare qui la pietra, il legname e il cibo ottenuti. Offre alloggio a 100 persone. Può essere catturato dal nemico. Terminati tutti gli altri edifici, torna qui per passare all'era tecnologica successiva.
+
+< Medium-range military vessel. Has two types of artillery on board: cannon and mortars. Cannon are suitable for short-range fire, mortars are efficient at long ranges and for shelling coastal buildings and enemy defences. Gold is required for maintenance. If you run out of gold, the galley will cease to fire. Requires much coal and iron to fire.
+> Nave militare dal raggio d'azione medio. A bordo ha due tipi di artiglieria: cannoni e mortai. I cannoni sono adatti per gli obiettivi vicini mentre i mortai sono utili a grande distanza e per bombardare coste e difese nemiche. Richiede oro per la manutenzione e se questo si esaurisce smette di sparare. Consuma molto ferro e carbone per sparare.
+
+< Siege gun. Provides plunging fire. Effective against fortifications and large infantry formations. Low rate and accuracy of fire. Requires gold. If you run out of gold, your howitzers will cease firing. Undefended howitzers may be captured by the enemy. Requires much coal and iron to fire.
+> Cannone da assedio. Effettua spari a parabola. Efficace contro fortificazioni e grandi formazioni di fanteria. Ha una bassa cadenza di fuoco e poca precisione. Richiede oro, e quando ne esaurisce le riserve smette di sparare. Se non è protetto verrà catturato dal nemico. Per sparare richiede molto ferro e carbone.
+
+< Long range gun. Provides plunging fire at long distances. Effective against towers and buildings. Ineffective against infantry and cavalry. High rate and accuracy of fire. Requires gold. If you run out of gold, your mortars will cease firing. Undefended mortars may be captured by the enemy. Requires much coal and iron to fire.
+> Cannone a lunga gittata con sparo a parabola. Efficace contro torri ed edifici ma non contro cavalleria e fanteria. Alta cadenza di fuoco e precisione. Richiede oro, e quando ne esaurisce le riserve smette di funzionare. Consuma molto ferro e carbone per sparare e se non è protetto può essere catturato.
+
+< Players have different save files.\ Can't continue the game with this save file.
+> I giocatori hanno file di salvataggio diversi.\ Impossibile continuare il gioco con questo file di salvataggio.
+
+< The game has been already started.\It is impossible to join the game.
+> Il gioco è già stato avviato.\Impossibile unirsi al gioco.
+
+< The game was created in the GameSpy Arcade.\It is impossible to join the game.
+> Il gioco è stato creato nella GameSpy Arcade.\Impossibile unirsi al gioco.
+
+< The version of the game is incompatible with your version (%s).\Can't join the game.
+> La versione del gioco è incompatibile con la tua versione (%s).\Impossibile unirsi al gioco.
+
+< 2. Woodcutting: "Design new woodworking tools (wood extraction efficiency +100%)".
+> 2. Produzione di legname: "Progetta nuovi attrezzi (produzione di legname +100%)".
+
+< 3. Stone quarrying: "Develop mining (stone extraction efficiency +200%)".
+> 3. Estrazione di pietra: "Sviluppa miniere (produttività estrazione pietra +200%)".
+
